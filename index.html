@@ -1,0 +1,1189 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美女胱得只剩皮肤_视频创作频道_皮肤质感影像社区</title>
+<meta name="description" content="美女胱得只剩皮肤，这里是聚焦肤质特写与光影美学的视频频道，收录皮肤质感短片、素颜镜头解析、打光评测与创作者访谈，适合影像爱好者与美妆内容创作者参考。">
+<meta name="keywords" content="皮肤质感短片,素颜特写,光影打光评测,肤质美学,影像创作">
+<style>
+:root{
+  --bg:#0d0b12;
+  --bg2:#141019;
+  --panel:#1a1520;
+  --panel2:#211a29;
+  --line:#2e2537;
+  --line2:#3b3048;
+  --text:#efe7f4;
+  --text2:#b6a8c4;
+  --text3:#8b7c9b;
+  --accent:#e8a0c8;
+  --accent2:#a882ff;
+  --accent3:#7fe0d0;
+  --warm:#ffc9a8;
+  --radius:14px;
+  --radius-s:9px;
+  --shadow:0 8px 28px rgba(0,0,0,.42);
+  --max:1300px;
+  --head-h:56px;
+  --bar-h:38px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1100px 620px at 82% -8%, rgba(168,130,255,.16), transparent 62%),
+    radial-gradient(900px 520px at 6% 4%, rgba(232,160,200,.13), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.2px}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent3);outline-offset:3px;border-radius:4px}
+
+/* ============ 吸顶公告条 ============ */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#2a1c33,#3a2246 45%,#2a1c33);
+  border-bottom:1px solid var(--line2);
+  height:var(--bar-h);
+  display:flex;align-items:center;
+  font-size:12.5px;color:#f2dcea;
+}
+.topbar-in{
+  max-width:var(--max);margin:0 auto;padding:0 18px;width:100%;
+  display:flex;align-items:center;gap:10px;overflow:hidden;
+}
+.topbar .dot{
+  width:7px;height:7px;border-radius:50%;background:var(--accent3);
+  box-shadow:0 0 0 3px rgba(127,224,208,.18);flex:0 0 auto;
+}
+.topbar b{color:#fff;font-weight:600}
+.topbar .tb-link{margin-left:auto;flex:0 0 auto;color:#ffd9ec;border-bottom:1px dashed rgba(255,217,236,.5);white-space:nowrap}
+.topbar .tb-txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ============ 吸顶页头 ============ */
+.site-head{
+  position:sticky;top:var(--bar-h);z-index:55;
+  background:rgba(13,11,18,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:var(--max);margin:0 auto;padding:0 18px;
+  height:var(--head-h);display:flex;align-items:center;gap:16px;
+}
+.logo{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.logo-mark{width:30px;height:30px;flex:0 0 auto}
+.logo-txt{font-size:16px;font-weight:800;letter-spacing:.5px;white-space:nowrap}
+.logo-txt em{font-style:normal;color:var(--accent)}
+.head-nav{display:flex;align-items:center;gap:2px;margin-left:6px;overflow:hidden}
+.head-nav a{
+  padding:7px 11px;border-radius:8px;font-size:13.5px;color:var(--text2);
+  white-space:nowrap;transition:.18s;
+}
+.head-nav a:hover{color:var(--text);background:var(--panel2)}
+.head-nav a.on{color:#1a1020;background:var(--accent);font-weight:600}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex:0 0 auto}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:170px;height:32px;border-radius:20px;border:1px solid var(--line2);
+  background:var(--panel);color:var(--text);padding:0 32px 0 13px;font-size:13px;
+  transition:.2s;
+}
+.search-wrap input::placeholder{color:var(--text3)}
+.search-wrap input:focus{outline:none;border-color:var(--accent2);width:196px;background:#1f1828}
+.search-wrap .s-ico{
+  position:absolute;right:11px;width:14px;height:14px;pointer-events:none;opacity:.65;
+}
+.menu-btn{
+  display:none;background:var(--panel);border:1px solid var(--line2);color:var(--text);
+  width:34px;height:32px;border-radius:8px;font-size:15px;line-height:1;
+}
+.search-feedback{
+  position:absolute;top:38px;right:0;width:260px;background:var(--panel2);
+  border:1px solid var(--line2);border-radius:10px;padding:10px 12px;font-size:12.5px;
+  color:var(--text2);box-shadow:var(--shadow);display:none;z-index:70;
+}
+.search-feedback.show{display:block}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(700px 420px at 78% 20%, rgba(232,160,200,.14), transparent 65%),
+    linear-gradient(180deg,#151020,#0d0b12);
+}
+.hero-in{
+  max-width:var(--max);margin:0 auto;padding:52px 18px 46px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;
+}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:1.6px;
+  color:var(--accent3);text-transform:uppercase;margin-bottom:16px;
+  border:1px solid rgba(127,224,208,.3);padding:4px 12px;border-radius:20px;
+  background:rgba(127,224,208,.06);
+}
+.hero h1{
+  font-size:clamp(28px,3.6vw,46px);letter-spacing:1px;margin-bottom:16px;
+  background:linear-gradient(100deg,#fff 12%,#f6c8e2 46%,#b79bff 88%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--text2);font-size:15.5px;max-width:38em;line-height:1.85}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{
+  display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 22px;border-radius:24px;
+  font-size:14px;font-weight:600;border:1px solid transparent;transition:.2s;white-space:nowrap;
+}
+.btn-main{background:linear-gradient(100deg,var(--accent),#c98ae8);color:#2a1024;box-shadow:0 6px 20px rgba(232,160,200,.28)}
+.btn-main:hover{transform:translateY(-1px);box-shadow:0 9px 26px rgba(232,160,200,.36)}
+.btn-ghost{border-color:var(--line2);color:var(--text);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--accent2);color:#fff}
+.hero-stats{display:flex;gap:26px;margin-top:32px;flex-wrap:wrap}
+.hero-stats div{font-size:12.5px;color:var(--text3)}
+.hero-stats b{display:block;font-size:21px;color:var(--text);font-weight:800;letter-spacing:.5px}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.5))}
+.hero-badge{
+  position:absolute;bottom:6px;left:6px;background:rgba(26,21,32,.9);
+  border:1px solid var(--line2);border-radius:11px;padding:9px 14px;font-size:12px;color:var(--text2);
+  backdrop-filter:blur(6px);
+}
+.hero-badge b{color:var(--accent3);font-weight:700}
+
+/* ============ 布局 ============ */
+.layout{
+  max-width:var(--max);margin:0 auto;padding:36px 18px 60px;
+  display:grid;grid-template-columns:186px minmax(0,1fr) 258px;gap:30px;align-items:start;
+}
+.layout > *{min-width:0}
+[id]{scroll-margin-top:calc(var(--bar-h) + var(--bar-h) + 14px)}
+
+/* 左频道栏 */
+.side-left{position:sticky;top:calc(var(--bar-h) + var(--bar-h) + 14px)}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 14px;
+}
+.side-title{
+  font-size:11.5px;letter-spacing:2px;color:var(--text3);text-transform:uppercase;
+  margin-bottom:12px;padding-left:3px;
+}
+.chan-list li + li{margin-top:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 10px;border-radius:8px;font-size:13.5px;color:var(--text2);transition:.16s;
+}
+.chan-list a:hover{background:var(--panel2);color:var(--text)}
+.chan-list a span.n{font-size:11px;color:var(--text3);background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:0 7px;line-height:17px}
+.chan-list a.act{background:rgba(232,160,200,.13);color:#ffd9ec;font-weight:600}
+.chan-list a.act span.n{color:#ffd9ec;border-color:rgba(232,160,200,.35);background:transparent}
+.side-note{
+  margin-top:16px;font-size:12px;color:var(--text3);line-height:1.7;
+  border-top:1px dashed var(--line2);padding-top:12px;
+}
+
+/* 主内容 */
+.main-col{display:flex;flex-direction:column;gap:38px}
+.section{}
+.sec-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.sec-head h2{font-size:21px;letter-spacing:.4px}
+.sec-head h2 .num{color:var(--accent);font-size:13px;font-weight:700;margin-right:8px;letter-spacing:1px}
+.sec-head .sub{font-size:12.5px;color:var(--text3);margin-bottom:2px}
+.sec-head .more{margin-left:auto;font-size:12.5px;color:var(--accent3);white-space:nowrap}
+.sec-head .more:hover{text-decoration:underline}
+.sec-desc{font-size:13.5px;color:var(--text2);margin:-6px 0 16px;max-width:56em}
+
+/* 概览正文 */
+.prose{font-size:14.5px;color:var(--text2);line-height:1.9}
+.prose p + p{margin-top:12px}
+.prose strong{color:var(--text);font-weight:600}
+.overview{
+  background:linear-gradient(160deg,var(--panel),#191320);
+  border:1px solid var(--line);border-radius:var(--radius);padding:24px 24px 22px;
+}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vcard{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.vcard:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:var(--shadow)}
+.vcard .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#221a2b}
+.vcard .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.vcard:hover .thumb img{transform:scale(1.05)}
+.vcard .thumb .tag{
+  position:absolute;top:9px;left:9px;background:rgba(13,11,18,.82);color:#ffd9ec;
+  font-size:11px;padding:2px 9px;border-radius:20px;border:1px solid rgba(232,160,200,.35);
+  backdrop-filter:blur(4px);
+}
+.vcard .thumb .hot{
+  position:absolute;bottom:9px;right:9px;background:rgba(13,11,18,.82);
+  font-size:11px;color:var(--accent3);padding:2px 8px;border-radius:20px;
+}
+.vcard .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.vcard h3{font-size:14.5px;line-height:1.45}
+.vcard .desc{font-size:12.5px;color:var(--text3);line-height:1.7;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{
+  font-size:11px;color:var(--text2);background:var(--bg2);
+  border:1px solid var(--line);border-radius:20px;padding:1px 9px;line-height:18px;
+}
+.chip.a{color:#ffd9ec;border-color:rgba(232,160,200,.3);background:rgba(232,160,200,.08)}
+.chip.b{color:#c9b8ff;border-color:rgba(168,130,255,.3);background:rgba(168,130,255,.08)}
+.chip.c{color:#a8f0e4;border-color:rgba(127,224,208,.3);background:rgba(127,224,208,.08)}
+.meta-row{display:flex;gap:12px;font-size:11.5px;color:var(--text3);border-top:1px dashed var(--line);padding-top:9px}
+.meta-row b{color:var(--warm);font-weight:700}
+
+/* 更新流 */
+.feed{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.feed li{
+  display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:12px 16px;border-bottom:1px solid var(--line);transition:.16s;
+}
+.feed li:last-child{border-bottom:0}
+.feed li:hover{background:var(--panel2)}
+.feed .time{font-size:11.5px;color:var(--text3);font-variant-numeric:tabular-nums}
+.feed .tt{font-size:13.5px;font-weight:600;color:var(--text)}
+.feed .tt small{display:block;font-weight:400;font-size:12px;color:var(--text3);margin-top:1px;line-height:1.6}
+.feed .st{
+  font-size:11px;padding:2px 9px;border-radius:20px;white-space:nowrap;
+  border:1px solid var(--line2);color:var(--text2);background:var(--bg2);
+}
+.feed .st.new{color:#2a1024;background:var(--accent3);border-color:transparent;font-weight:700}
+.feed .st.live{color:#ffd9ec;border-color:rgba(232,160,200,.4);background:rgba(232,160,200,.1)}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:14px 15px;transition:.18s;display:block;
+}
+.cat:hover{border-color:var(--accent2);background:var(--panel2);transform:translateY(-2px)}
+.cat b{display:block;font-size:14px;margin-bottom:4px}
+.cat span{font-size:11.5px;color:var(--text3);line-height:1.6;display:block}
+.cat i{font-style:normal;font-size:11px;color:var(--accent3);display:block;margin-top:7px}
+
+/* 深度解析 */
+.deep{
+  background:linear-gradient(170deg,#1b1524,#141019);
+  border:1px solid var(--line2);border-radius:var(--radius);padding:26px 26px 24px;
+}
+.deep h3{font-size:16px;margin:22px 0 9px;color:#fff;display:flex;align-items:center;gap:9px}
+.deep h3:first-of-type{margin-top:6px}
+.deep h3::before{content:"";width:4px;height:15px;border-radius:2px;background:linear-gradient(180deg,var(--accent),var(--accent2))}
+.deep p{font-size:14px;color:var(--text2);line-height:1.9}
+.deep ul{margin:10px 0 4px;display:flex;flex-direction:column;gap:7px}
+.deep ul li{
+  font-size:13.5px;color:var(--text2);padding-left:18px;position:relative;line-height:1.8;
+}
+.deep ul li::before{content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--accent2);opacity:.8}
+.deep ul li b{color:#fff;font-weight:600}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.cmp{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);padding:15px 16px;
+}
+.cmp h4{font-size:13.5px;margin-bottom:9px;color:var(--accent3)}
+.cmp.b h4{color:var(--warm)}
+.cmp dl{margin:0;font-size:12.5px;color:var(--text2);line-height:1.75}
+.cmp dt{color:var(--text3);font-size:11.5px;margin-top:8px}
+.cmp dt:first-child{margin-top:0}
+.cmp dd{margin:0;color:var(--text)}
+
+/* 编号步骤 */
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.step{
+  counter-increment:s;position:relative;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius-s);padding:14px 16px 14px 56px;
+}
+.step::before{
+  content:counter(s,decimal-leading-zero);position:absolute;left:15px;top:13px;
+  font-size:15px;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;
+}
+.step b{display:block;font-size:13.5px;margin-bottom:3px}
+.step span{font-size:12.5px;color:var(--text3);line-height:1.7;display:block}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  list-style:none;cursor:pointer;padding:14px 46px 14px 18px;position:relative;
+  font-size:14px;font-weight:600;color:var(--text);transition:.16s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";position:absolute;right:18px;top:11px;font-size:19px;font-weight:400;
+  color:var(--accent);transition:.2s;line-height:1.4;
+}
+.faq details[open] summary{background:var(--panel2);color:#fff}
+.faq details[open] summary::after{content:"−"}
+.faq .ans{padding:0 18px 16px;font-size:13.5px;color:var(--text2);line-height:1.85}
+.faq summary:hover{background:var(--panel2)}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;
+}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{
+  width:24px;height:24px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent2),var(--accent));
+  font-size:11px;color:#1a1020;font-weight:800;display:flex;align-items:center;justify-content:center;
+}
+.cmt .nick{font-size:12.5px;font-weight:600;color:var(--text)}
+.cmt .tm{font-size:11px;color:var(--text3);margin-left:auto}
+.cmt p{font-size:12.5px;color:var(--text2);line-height:1.75}
+.cmt .ref{font-size:11px;color:var(--accent3);margin-top:6px;display:inline-block}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.news{
+  display:grid;grid-template-columns:110px minmax(0,1fr);gap:13px;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:11px;transition:.18s;
+}
+.news:hover{border-color:var(--line2);background:var(--panel2)}
+.news img{width:110px;height:82px;object-fit:cover;border-radius:7px}
+.news .nd{font-size:11px;color:var(--text3);font-variant-numeric:tabular-nums}
+.news h4{font-size:13px;margin:2px 0 4px;line-height:1.5}
+.news p{font-size:11.5px;color:var(--text3);line-height:1.65}
+
+/* 标签索引 */
+.tagindex{display:flex;flex-wrap:wrap;gap:8px}
+.tagindex a{
+  font-size:12.5px;color:var(--text2);background:var(--panel);border:1px solid var(--line);
+  border-radius:20px;padding:5px 14px;transition:.16s;
+}
+.tagindex a:hover{color:#1a1020;background:var(--accent);border-color:transparent;font-weight:600}
+
+/* 榜单 */
+.rank{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel)}
+.rank li{
+  display:grid;grid-template-columns:34px minmax(0,1fr) 92px 54px;gap:12px;align-items:center;
+  padding:11px 16px;border-bottom:1px solid var(--line);font-size:12.5px;
+}
+.rank li:last-child{border-bottom:0}
+.rank li:hover{background:var(--panel2)}
+.rank .rk{font-size:15px;font-weight:800;color:var(--text3);font-variant-numeric:tabular-nums;text-align:center}
+.rank li:nth-child(1) .rk{color:var(--accent)}
+.rank li:nth-child(2) .rk{color:var(--warm)}
+.rank li:nth-child(3) .rk{color:var(--accent3)}
+.rank .rn{font-weight:600;color:var(--text);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .rk-t{font-size:11px;color:var(--text3)}
+.rank .rv{text-align:right;font-size:12px;color:var(--warm);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 右辅助栏 */
+.side-right{display:flex;flex-direction:column;gap:16px;position:sticky;top:calc(var(--bar-h) + var(--bar-h) + 14px)}
+.r-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:15px 15px 13px}
+.r-card .r-title{font-size:13px;font-weight:700;margin-bottom:11px;display:flex;align-items:center;gap:7px}
+.r-card .r-title::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--accent)}
+.hot-list li + li{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.hot-list .hl-t{font-size:12.5px;font-weight:600;line-height:1.5;display:block;color:var(--text)}
+.hot-list .hl-t:hover{color:var(--accent)}
+.hot-list .hl-m{font-size:11px;color:var(--text3);margin-top:2px;display:flex;gap:8px}
+.hot-list .hl-m em{font-style:normal;color:var(--accent3)}
+.up-list li{display:flex;gap:8px;font-size:12px;color:var(--text2);line-height:1.65;padding:6px 0;border-bottom:1px dashed var(--line)}
+.up-list li:last-child{border-bottom:0}
+.up-list .u-t{font-size:10.5px;color:var(--text3);flex:0 0 36px;font-variant-numeric:tabular-nums}
+.r-tip{font-size:11.5px;color:var(--text3);line-height:1.7;margin-top:10px;border-top:1px dashed var(--line);padding-top:10px}
+
+/* 页尾 */
+.site-foot{border-top:1px solid var(--line2);background:linear-gradient(180deg,#120e18,#0b090f);margin-top:20px}
+.foot-in{max-width:var(--max);margin:0 auto;padding:40px 18px 26px}
+.foot-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.foot-brand .logo{margin-bottom:12px}
+.foot-brand p{font-size:12.5px;color:var(--text3);line-height:1.8;max-width:26em}
+.foot-col h5{font-size:12.5px;color:var(--text2);margin-bottom:11px;letter-spacing:.6px}
+.foot-col a{display:block;font-size:12.5px;color:var(--text3);padding:3.5px 0;transition:.16s}
+.foot-col a:hover{color:var(--accent)}
+.foot-bot{padding-top:18px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:11.5px;color:var(--text3);line-height:1.8}
+.foot-bot .fb-l{max-width:62em}
+
+/* ============ 响应式 ============ */
+@media (max-width:1120px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 230px;gap:22px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px;gap:24px}
+  .side-left{
+    position:static;grid-column:1/-1;order:-1;
+  }
+  .side-left .side-card{padding:12px}
+  .chan-list{display:flex;flex-wrap:wrap;gap:6px}
+  .chan-list li + li{margin-top:0}
+  .chan-list a{padding:6px 12px;border:1px solid var(--line);border-radius:20px;font-size:12.5px}
+  .chan-list a span.n{display:none}
+  .side-note{display:none}
+  .side-left .side-title{margin-bottom:9px}
+  .main-col{order:1}
+  .side-right{order:2}
+  .hero-in{grid-template-columns:1fr;gap:30px}
+  .hero-art{max-width:440px;margin:0 auto;width:100%}
+  .head-nav{display:none}
+  .menu-btn{display:block}
+  .head-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:var(--head-h);
+    background:#151020;border-bottom:1px solid var(--line2);padding:10px 14px;
+    flex-wrap:wrap;gap:6px;box-shadow:var(--shadow);
+  }
+  .head-nav.open a{border:1px solid var(--line);border-radius:20px;padding:6px 13px;font-size:13px}
+  .search-wrap input{width:150px}
+  .search-wrap input:focus{width:170px}
+}
+@media (max-width:740px){
+  body{font-size:14.5px}
+  .layout{grid-template-columns:minmax(0,1fr);gap:26px;padding:26px 14px 48px}
+  .side-right{position:static}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:1fr 1fr}
+  .cmt-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .compare{grid-template-columns:1fr}
+  .hero-in{padding:34px 14px 32px}
+  .hero-stats{gap:18px}
+  .hero-stats b{font-size:18px}
+  .feed li{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .feed .time{grid-column:1/-1;font-size:11px}
+  .rank li{grid-template-columns:26px minmax(0,1fr) 46px;gap:8px}
+  .rank .rk-t{display:none}
+  .foot-top{grid-template-columns:1fr 1fr;gap:22px}
+  .overview,.deep{padding:18px 16px}
+  .topbar .tb-link{display:none}
+  .search-wrap{display:none}
+  .head-in{gap:10px}
+  .logo-txt{font-size:14.5px}
+  .sec-head h2{font-size:18px}
+  .news{grid-template-columns:96px minmax(0,1fr)}
+  .news img{width:96px;height:74px}
+  .deep h3{font-size:15px}
+}
+@media (max-width:400px){
+  .cat-grid{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="topbar">
+  <div class="topbar-in">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="tb-txt">本周新增 <b>14 条</b> 皮肤质感短片 · 「素颜打光实验室」第 6 期已上线 · 11 月光影榜更新</span>
+    <a class="tb-link" href="#feed">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="head-in">
+    <a class="logo" href="#top" aria-label="美女胱得只剩皮肤 首页">
+      <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="lgm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e8a0c8"/>
+            <stop offset="1" stop-color="#a882ff"/>
+          </linearGradient>
+        </defs>
+        <circle cx="20" cy="20" r="17" fill="none" stroke="url(#lgm)" stroke-width="1.6" opacity=".7"/>
+        <path d="M20 7c6 4 6 22 0 26-6-4-6-22 0-26z" fill="url(#lgm)" opacity=".28"/>
+        <path d="M20 7c6 4 6 22 0 26-6-4-6-22 0-26z" fill="none" stroke="url(#lgm)" stroke-width="1.4"/>
+        <circle cx="20" cy="20" r="4.2" fill="url(#lgm)"/>
+        <circle cx="20" cy="20" r="7.4" fill="none" stroke="#7fe0d0" stroke-width="1" opacity=".75"/>
+      </svg>
+      <span class="logo-txt">美女<em>胱</em>得只剩皮肤</span>
+    </a>
+
+    <nav class="head-nav" id="headNav" aria-label="主题导航">
+      <a href="#top" class="on">首页</a>
+      <a href="#featured">质感短片</a>
+      <a href="#feed">更新动态</a>
+      <a href="#cats">分类</a>
+      <a href="#deep">深度解析</a>
+      <a href="#faq">问答</a>
+      <a href="#rank">光影榜</a>
+    </nav>
+
+    <div class="head-tools">
+      <div class="search-wrap">
+        <input type="search" id="siteSearch" placeholder="搜索短片 / 创作者" aria-label="站内搜索" autocomplete="off">
+        <svg class="s-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="8.6" cy="8.6" r="5.4" stroke="#b6a8c4" stroke-width="1.7"/>
+          <path d="M12.8 12.8L17 17" stroke="#b6a8c4" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <div class="search-feedback" id="searchFb" role="status" aria-live="polite"></div>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="headNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-in">
+    <div>
+      <span class="hero-kicker">Skin Texture · 光影影像</span>
+      <h1>美女胱得只剩皮肤</h1>
+      <p class="lead">一个只谈肤质与光线的影像频道。这里收录素颜特写短片、皮肤微距镜头、柔光与硬光对比测试，以及创作者对「质感」的具体拆解——从毛孔层次到皮下血色的还原，都摆在镜头前慢慢看。</p>
+      <div class="hero-actions">
+        <a class="btn btn-main" href="#featured">看本期精选短片</a>
+        <a class="btn btn-ghost" href="#guide">按体验路径挑选</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,286</b>收录短片</div>
+        <div><b>74</b>位常驻创作者</div>
+        <div><b>14</b>本周新增</div>
+        <div><b>9.2</b>本期平均评分</div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 420 360" role="img" aria-label="皮肤质感与光线的抽象构图">
+        <defs>
+          <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e8a0c8" stop-opacity=".9"/>
+            <stop offset="1" stop-color="#a882ff" stop-opacity=".25"/>
+          </linearGradient>
+          <linearGradient id="hg2" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0" stop-color="#7fe0d0" stop-opacity=".8"/>
+            <stop offset="1" stop-color="#a882ff" stop-opacity="0"/>
+          </linearGradient>
+          <radialGradient id="hg3" cx=".38" cy=".34" r=".72">
+            <stop offset="0" stop-color="#f8d3e8" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#1a1520" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect x="0" y="0" width="420" height="360" rx="20" fill="#141019"/>
+        <rect x="0" y="0" width="420" height="360" rx="20" fill="url(#hg3)"/>
+        <ellipse cx="205" cy="176" rx="112" ry="132" fill="none" stroke="url(#hg1)" stroke-width="1.5" opacity=".8"/>
+        <ellipse cx="205" cy="176" rx="84" ry="104" fill="none" stroke="#7fe0d0" stroke-width="1" opacity=".45"/>
+        <ellipse cx="205" cy="176" rx="58" ry="74" fill="url(#hg1)" opacity=".2"/>
+        <path d="M96 250c34-20 58-52 64-92 6-41-8-70-8-70" fill="none" stroke="url(#hg2)" stroke-width="1.6"/>
+        <path d="M330 96c-32 22-55 55-60 95-5 40 10 68 10 68" fill="none" stroke="url(#hg2)" stroke-width="1.6" opacity=".8"/>
+        <g opacity=".9">
+          <circle cx="286" cy="86" r="3.4" fill="#e8a0c8"/>
+          <circle cx="120" cy="132" r="2.6" fill="#7fe0d0"/>
+          <circle cx="326" cy="228" r="2.4" fill="#a882ff"/>
+          <circle cx="152" cy="284" r="2.2" fill="#ffc9a8"/>
+        </g>
+        <g stroke="#3b3048" stroke-width="1">
+          <line x1="42" y1="46" x2="42" y2="314"/>
+          <line x1="378" y1="46" x2="378" y2="314"/>
+        </g>
+        <text x="52" y="66" fill="#8b7c9b" font-size="10" font-family="sans-serif" letter-spacing="2">SKIN / TEXTURE</text>
+        <text x="52" y="82" fill="#b6a8c4" font-size="9" font-family="sans-serif" letter-spacing="1.4">LIGHT TEST 06</text>
+        <text x="308" y="308" fill="#8b7c9b" font-size="10" font-family="sans-serif" letter-spacing="2">1:1 MACRO</text>
+      </svg>
+      <div class="hero-badge">当前主推 · <b>「素颜打光实验室 06」</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 主体 -->
+<div class="layout">
+
+  <!-- 左频道栏 -->
+  <aside class="side-left">
+    <div class="side-card">
+      <div class="side-title">频道索引</div>
+      <ul class="chan-list">
+        <li><a href="#featured" class="act">质感短片 <span class="n">426</span></a></li>
+        <li><a href="#feed">更新动态 <span class="n">14</span></a></li>
+        <li><a href="#cats">分类入口 <span class="n">8</span></a></li>
+        <li><a href="#deep">深度解析 <span class="n">4</span></a></li>
+        <li><a href="#guide">体验路径 <span class="n">5</span></a></li>
+        <li><a href="#faq">常见问答 <span class="n">6</span></a></li>
+        <li><a href="#comments">观众评论 <span class="n">18</span></a></li>
+        <li><a href="#news">相关资讯 <span class="n">6</span></a></li>
+        <li><a href="#relate">延伸方向 <span class="n">7</span></a></li>
+        <li><a href="#rank">光影榜单 <span class="n">10</span></a></li>
+      </ul>
+      <div class="side-note">频道按呈现方式划分，不是按人物分类。想看皮肤本身，从「微距肤质」进；想看怎么打光，从「柔光测试」进。</div>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main class="main-col">
+
+    <!-- 1. 主题领域概览 -->
+    <section class="section" id="overview" aria-labelledby="h-overview">
+      <div class="sec-head">
+        <h2 id="h-overview"><span class="num">01</span>这一领域在拍什么</h2>
+        <span class="sub">肤质特写影像的内容版图</span>
+      </div>
+      <div class="overview prose">
+        <p>把镜头推到只剩皮肤，是近年影像创作里一个越来越清晰的方向。它不靠剧情、不靠台词，靠的是<strong>皮肤本身的层次</strong>：毛孔的疏密、角质的光泽、皮下血色透出的冷暖，以及光线划过颧骨时那一小段高光如何过渡到阴影。美女胱得只剩皮肤这类内容，本质上是把「人」退到背景，把「肤」推到前景。</p>
+        <p>目前这个方向大致分成几支：一是<strong>素颜微距短片</strong>，用 90mm 或 100mm 微距镜头贴近拍摄，4K 分辨率下能看清鼻翼两侧的细微纹理；二是<strong>打光测试</strong>，同一张脸在柔光箱、环形灯、硬光、窗光下各拍一段，对比肤质表现；三是<strong>肤质记录档案</strong>，同一创作者按月拍摄，观察季节、作息、护肤变化在皮肤上的具体痕迹；四是<strong>后期质感拆解</strong>，讲调色时如何保留皮肤细节而不过度磨皮。</p>
+        <p>值得关注的具体条目包括：素颜打光实验室系列的第 6 期、微距镜头下的鼻翼毛孔对照、窗光与环形灯的双盲对比、以及几位常驻创作者做的「同一张脸十二种光位」长片。这些内容对美妆从业者、人像摄影师、影像调色师都有直接参考价值，也适合单纯想看清皮肤真实质感的观众。</p>
+      </div>
+    </section>
+
+    <!-- 2. 精选内容推荐 -->
+    <section class="section" id="featured" aria-labelledby="h-featured">
+      <div class="sec-head">
+        <h2 id="h-featured"><span class="num">02</span>本期精选短片</h2>
+        <span class="sub">6 条可完整观看</span>
+        <a class="more" href="#rank">看完整榜单 →</a>
+      </div>
+      <p class="sec-desc">每条都标注了拍摄镜头、光源类型与时长，方便按自己的设备条件挑。</p>
+      <div class="card-grid" id="featuredGrid">
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/suyan-dg06/400/300" width="400" height="300" loading="lazy" alt="素颜打光实验室第六期环形灯下的侧脸特写">
+            <span class="tag">打光测试</span>
+            <span class="hot">★ 9.4</span>
+          </div>
+          <div class="body">
+            <h3>素颜打光实验室 06：环形灯下的鼻梁高光</h3>
+            <p class="desc">用 55cm 环形灯正打，观察鼻梁与颧骨高光如何连成一条线，同时记录毛孔在高光区的可见度变化，附三种距离对照。</p>
+            <div class="chips"><span class="chip a">环形灯</span><span class="chip">微距</span><span class="chip b">4K</span></div>
+            <div class="meta-row"><span>时长 <b>12:40</b></span><span>更新 11-27</span></div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/kongmu-biyi/400/300" width="400" height="300" loading="lazy" alt="微距镜头下鼻翼毛孔的细节特写">
+            <span class="tag">微距肤质</span>
+            <span class="hot">★ 9.1</span>
+          </div>
+          <div class="body">
+            <h3>鼻翼毛孔对照：90mm 微距下的三种清洁状态</h3>
+            <p class="desc">同一张脸在清洁后、保湿后、出汗后三个状态各拍一段，把毛孔边缘的角质反光差异逐帧标出来，实拍无滤镜。</p>
+            <div class="chips"><span class="chip c">90mm</span><span class="chip">毛孔</span><span class="chip a">对照</span></div>
+            <div class="meta-row"><span>时长 <b>08:16</b></span><span>更新 11-25</span></div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/chuangguang-cd/400/300" width="400" height="300" loading="lazy" alt="窗光下皮肤质感的自然光特写">
+            <span class="tag">自然光</span>
+            <span class="hot">★ 9.3</span>
+          </div>
+          <div class="body">
+            <h3>北窗光一小时：同一张脸的肤质变化记录</h3>
+            <p class="desc">上午九点到十点，固定机位每隔五分钟拍一张，看窗光角度移动如何改变脸颊的明暗分界与皮肤通透感。</p>
+            <div class="chips"><span class="chip c">窗光</span><span class="chip">延时</span><span class="chip b">静态对照</span></div>
+            <div class="meta-row"><span>时长 <b>06:52</b></span><span>更新 11-24</span></div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/yingguang-duibi/400/300" width="400" height="300" loading="lazy" alt="硬光与柔光下的脸颊质感对比画面">
+            <span class="tag">光源对比</span>
+            <span class="hot">★ 8.9</span>
+          </div>
+          <div class="body">
+            <h3>硬光 vs 柔光：脸颊质感差在哪</h3>
+            <p class="desc">左侧 120W 硬光裸灯，右侧 90cm 柔光箱，同机位同参数，逐段对比皮肤阴影的锐利程度与细节保留量。</p>
+            <div class="chips"><span class="chip b">硬光</span><span class="chip a">柔光箱</span><span class="chip">双机位</span></div>
+            <div class="meta-row"><span>时长 <b>10:04</b></span><span>更新 11-22</span></div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/shizhi-dangan/400/300" width="400" height="300" loading="lazy" alt="按月拍摄的肤质记录档案封面">
+            <span class="tag">肤质档案</span>
+            <span class="hot">★ 9.0</span>
+          </div>
+          <div class="body">
+            <h3>肤质档案 11 月：换季后两颊的变化</h3>
+            <p class="desc">同一位创作者连续第十一个月记录，本期重点看两颊泛红区域的边界变化，以及下颌线附近的干燥纹理。</p>
+            <div class="chips"><span class="chip">长期记录</span><span class="chip c">素颜</span><span class="chip a">月度</span></div>
+            <div class="meta-row"><span>时长 <b>14:30</b></span><span>更新 11-20</span></div>
+          </div>
+        </article>
+
+        <article class="vcard">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tiaose-shizhi/400/300" width="400" height="300" loading="lazy" alt="调色软件中保留皮肤细节的示波器画面">
+            <span class="tag">后期质感</span>
+            <span class="hot">★ 8.7</span>
+          </div>
+          <div class="body">
+            <h3>调色时怎么留住皮肤细节而不显脏</h3>
+            <p class="desc">用示波器看肤色线位置，演示降饱和与提亮阴影两种思路下，毛孔细节的保留程度差别，含工程文件思路。</p>
+            <div class="chips"><span class="chip b">调色</span><span class="chip">示波器</span><span class="chip c">肤色线</span></div>
+            <div class="meta-row"><span>时长 <b>11:18</b></span><span>更新 11-18</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. 最新更新 -->
+    <section class="section" id="feed" aria-labelledby="h-feed">
+      <div class="sec-head">
+        <h2 id="h-feed"><span class="num">03</span>最新更新与动态</h2>
+        <span class="sub">近七日</span>
+      </div>
+      <ul class="feed">
+        <li><span class="time">11-29 09:20</span><span class="tt">素颜打光实验室 06 正片上线<small>环形灯正打与侧打两组对比，附拍摄参数表</small></span><span class="st new">新增</span></li>
+        <li><span class="time">11-28 21:05</span><span class="tt">今晚 21:30 直播：微距镜头怎么选<small>90mm 与 100mm 的最近对焦距离实测</small></span><span class="st live">直播</span></li>
+        <li><span class="time">11-28 14:40</span><span class="tt">「窗光一小时」延时片段补更<small>新增午后三点的斜射光段落</small></span><span class="st">更新</span></li>
+        <li><span class="time">11-27 18:12</span><span class="tt">肤质档案 11 月号发布<small>换季两颊泛红边界对比，含十个月连续数据</small></span><span class="st new">新增</span></li>
+        <li><span class="time">11-27 10:30</span><span class="tt">硬光柔光对比片修订第 3 版<small>补入 45 度侧光机位，修正色温标注</small></span><span class="st">修订</span></li>
+        <li><span class="time">11-26 16:50</span><span class="tt">新创作者入驻：@像素皮相<small>主攻皮下血色还原与白平衡校准</small></span><span class="st">入驻</span></li>
+        <li><span class="time">11-26 09:15</span><span class="tt">调色教程工程文件开放下载<small>含肤色线参考图层，需登录后获取</small></span><span class="st">素材</span></li>
+        <li><span class="time">11-25 20:00</span><span class="tt">鼻翼毛孔对照片上线<small>三种清洁状态逐帧标注完成</small></span><span class="st new">新增</span></li>
+        <li><span class="time">11-25 11:40</span><span class="tt">11 月光影榜投票开启<small>十部短片入围，投票截至 12-02</small></span><span class="st">活动</span></li>
+        <li><span class="time">11-24 15:22</span><span class="tt">微距拍摄机位模板更新<small>新增侧 30 度与俯 45 度两套预设</small></span><span class="st">更新</span></li>
+        <li><span class="time">11-23 19:08</span><span class="tt">创作者对谈：素颜镜头的分寸感<small>三位创作者聊「真实」与「好看」的边界</small></span><span class="st">访谈</span></li>
+        <li><span class="time">11-22 13:35</span><span class="tt">硬光柔光对比片上架<small>双机位同参数拍摄，附原始素材说明</small></span><span class="st new">新增</span></li>
+      </ul>
+    </section>
+
+    <!-- 4. 分类入口 -->
+    <section class="section" id="cats" aria-labelledby="h-cats">
+      <div class="sec-head">
+        <h2 id="h-cats"><span class="num">04</span>按方向找片</h2>
+        <span class="sub">8 个具体分类</span>
+      </div>
+      <div class="cat-grid">
+        <a class="cat" href="#featured"><b>微距肤质</b><span>90mm 以上贴近拍摄，看毛孔、角质、细纹的真实层次</span><i>126 条</i></a>
+        <a class="cat" href="#featured"><b>素颜特写</b><span>无底妆无滤镜，只保留自然肤色与皮下血色</span><i>214 条</i></a>
+        <a class="cat" href="#deep"><b>打光测试</b><span>环形灯、柔光箱、硬光、窗光的同机位对照</span><i>88 条</i></a>
+        <a class="cat" href="#deep"><b>柔光与硬光</b><span>阴影锐利度对皮肤质感的直接影响</span><i>63 条</i></a>
+        <a class="cat" href="#news"><b>后期调色</b><span>示波器肤色线、降饱和与细节保留的取舍</span><i>97 条</i></a>
+        <a class="cat" href="#guide"><b>肤质档案</b><span>按月记录同一张脸，观察季节与作息痕迹</span><i>42 条</i></a>
+        <a class="cat" href="#news"><b>器材评测</b><span>微距镜头、补光灯、反光板在肤质拍摄中的表现</span><i>155 条</i></a>
+        <a class="cat" href="#comments"><b>创作者访谈</b><span>拍摄思路、分寸感与真实边界的对谈</span><i>31 条</i></a>
+      </div>
+    </section>
+
+    <!-- 5. 深度解析 -->
+    <section class="section" id="deep" aria-labelledby="h-deep">
+      <div class="sec-head">
+        <h2 id="h-deep"><span class="num">05</span>深度解析：质感由什么决定</h2>
+        <span class="sub">主阅读区 · 约 480 字</span>
+      </div>
+      <div class="deep">
+        <p>同样一张素颜，为什么有的画面看起来是「皮肤」，有的看起来是「塑料」？差别不在后期滤镜，而在三个可测量的环节：光线角度、色温匹配、以及镜头与皮肤的距离。美女胱得只剩皮肤的短片之所以耐看，往往是把这三件事都做扎实了。</p>
+
+        <h3>一、角度决定阴影落在哪</h3>
+        <p>正面平光会把皮肤压平，毛孔细节被高光吃掉；侧 30 度到 45 度是常见选择，光从颧骨斜切过去，鼻翼一侧留出浅阴影，毛孔边缘就有了立体参照。再往上到 60 度以上，阴影变硬，适合强调轮廓但不适合看质感。</p>
+        <ul>
+          <li><b>正打 0 度：</b>干净但扁平，适合展示整体肤色的均匀度</li>
+          <li><b>侧 30—45 度：</b>质感最完整，毛孔、细纹、皮下血色都能读到</li>
+          <li><b>顶 70 度以上：</b>强调骨相，皮肤细节会被阴影吞掉大半</li>
+        </ul>
+
+        <h3>二、色温不准，肤色就假</h3>
+        <p>皮肤是暖色偏红，但白平衡一旦偏蓝，脸颊就会显出灰调，看起来像失血。拍摄前用灰卡校准、后期用示波器确认肤色线落在 70%—80% 亮度区间，是保留真实感的常规做法。很多「只剩皮肤」的片子看着不舒服，问题常出在这一步。</p>
+
+        <h3>三、距离与压缩感</h3>
+        <p>微距镜头贴近拍摄会压缩空间，鼻梁到脸颊的过渡被拉平，细节更多但立体感下降。因此常见做法是：全脸用 50mm 交代比例，局部用 90mm 或 100mm 微距补细节，两段剪在一起，观众才不会因为全程贴脸而失去空间参照。</p>
+
+        <div class="compare">
+          <div class="cmp">
+            <h4>偏「记录」的拍法</h4>
+            <dl>
+              <dt>光源</dt><dd>单侧窗光或柔光箱，不补光</dd>
+              <dt>后期</dt><dd>只做白平衡与轻度对比，不磨皮</dd>
+              <dt>适合</dt><dd>肤质档案、长期对比、教学素材</dd>
+            </dl>
+          </div>
+          <div class="cmp b">
+            <h4>偏「呈现」的拍法</h4>
+            <dl>
+              <dt>光源</dt><dd>主光加轮廓光，控制高光走向</dd>
+              <dt>后期</dt><dd>保留细节前提下柔化局部瑕疵</dd>
+              <dt>适合</dt><dd>作品向短片、光源测试、审美展示</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 体验指南 -->
+    <section class="section" id="guide" aria-labelledby="h-guide">
+      <div class="sec-head">
+        <h2 id="h-guide"><span class="num">06</span>观看与挑选路径</h2>
+        <span class="sub">按投入时间排序</span>
+      </div>
+      <p class="sec-desc">第一次接触这个方向，不必从最长的片看起。下面按「先看什么、怎么判断值不值得看」排了一个顺序。</p>
+      <div class="steps">
+        <div class="step">
+          <b>先看 6—8 分钟的对照片</b>
+          <span>硬光与柔光的双机位对比最直观，十几分钟内就能建立「光怎么改变肤质」的基本判断，不依赖任何前置知识。</span>
+        </div>
+        <div class="step">
+          <b>再挑一条微距短片看细节</b>
+          <span>注意看鼻翼、下颌线、颧骨三个位置，能看清毛孔边缘与角质反光，说明这条片子的拍摄条件是达标的。</span>
+        </div>
+        <div class="step">
+          <b>判断一条片子值不值得投入时间</b>
+          <span>看它是否标注了镜头焦段、光源类型、拍摄距离。有这三项，说明创作者知道自己拍的是什么；只写「氛围感」的，多半看不出具体质感。</span>
+        </div>
+        <div class="step">
+          <b>同类条目怎么比较</b>
+          <span>同主题下优先选时长 8 分钟以上、有前后对照的版本。单段无对照的短片适合看审美，不适合拿来判断技术细节。</span>
+        </div>
+        <div class="step">
+          <b>想自己拍，从肤质档案类入手</b>
+          <span>固定机位、固定时间、固定光源，连续记录一个月，比一次拍十条不同风格更能看出皮肤的真实变化。</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq" aria-labelledby="h-faq">
+      <div class="sec-head">
+        <h2 id="h-faq"><span class="num">07</span>常见问答</h2>
+        <span class="sub">6 个高频问题</span>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>素颜特写短片一般多久更新一次？</summary>
+          <div class="ans">按频道目前的节奏，主推的素颜与微距类短片大约每周 2—3 条，肤质档案类按月更新一条，打光测试系列每两周一期。遇到换季或新器材评测，会临时加更对照片。</div>
+        </details>
+        <details>
+          <summary>微距肤质短片和普通美妆视频有什么区别？</summary>
+          <div class="ans">前者关注皮肤本身在镜头下的呈现——毛孔、角质、血色、光影过渡，通常不涉及产品推荐；后者以妆容效果和产品使用为主。看片时可以留意是否标注了镜头焦段和光源类型，这是区分两者的直接标志。</div>
+        </details>
+        <details>
+          <summary>第一次接触这个方向，从哪条开始看比较好？</summary>
+          <div class="ans">建议从「硬光 vs 柔光：脸颊质感差在哪」入手，双机位同参数对照，看完基本能理解光位对肤质的影响，再去看「素颜打光实验室 06」会更顺。</div>
+        </details>
+        <details>
+          <summary>为什么有些片子里皮肤看起来很假？</summary>
+          <div class="ans">常见原因有三个：白平衡偏蓝导致肤色发灰、过度磨皮抹掉毛孔层次、正面平光把细节压平。判断时可以看鼻翼和下颌线，如果这两处完全没有纹理过渡，基本就是处理过度了。</div>
+        </details>
+        <details>
+          <summary>拍肤质特写一定要用微距镜头吗？</summary>
+          <div class="ans">不一定。50mm 到 85mm 的中焦镜头配合适当裁切，也能拍出可用的质感画面，只是最近对焦距离更远、细节量少一些。微距的优势在于能贴到 30cm 以内，把毛孔边缘拍清楚。</div>
+        </details>
+        <details>
+          <summary>肤质档案类内容一般看什么指标？</summary>
+          <div class="ans">主要看三点：泛红区域的边界是否变化、两颊干燥纹理的密度、以及整体肤色的冷暖偏移。按月对比时，固定机位和固定光源比单次的画质更重要。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8. 用户评论 -->
+    <section class="section" id="comments" aria-labelledby="h-comments">
+      <div class="sec-head">
+        <h2 id="h-comments"><span class="num">08</span>观众评论</h2>
+        <span class="sub">18 条 · 含中性评价</span>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><div class="who"><span class="av">林</span><span class="nick">林间慢拍</span><span class="tm">11-29</span></div><p>环形灯那期把鼻梁高光拍得太清楚了，我第一次意识到高光是一条线而不是一个点。</p><span class="ref">→ 素颜打光实验室 06</span></div>
+        <div class="cmt"><div class="who"><span class="av">陈</span><span class="nick">陈皮不加糖</span><span class="tm">11-29</span></div><p>毛孔对照那段有点超出我预期，三种状态差别比想象中小，反而是角质反光变化更明显。</p><span class="ref">→ 鼻翼毛孔对照</span></div>
+        <div class="cmt"><div class="who"><span class="av">苏</span><span class="nick">苏打水三分</span><span class="tm">11-28</span></div><p>窗光一小时看着很舒服，但说实话信息量不算大，更像氛围片。适合放松时看。</p><span class="ref">→ 北窗光一小时</span></div>
+        <div class="cmt"><div class="who"><span class="av">周</span><span class="nick">周末调色师</span><span class="tm">11-28</span></div><p>示波器那段讲得很实在，肤色线落在 70% 左右确实比凭感觉调稳得多。</p><span class="ref">→ 调色时怎么留住皮肤细节</span></div>
+        <div class="cmt"><div class="who"><span class="av">何</span><span class="nick">何处有光</span><span class="tm">11-27</span></div><p>硬光柔光对比我反复看了三遍，45 度侧光那组是我目前见过最直观的。</p><span class="ref">→ 硬光 vs 柔光</span></div>
+        <div class="cmt"><div class="who"><span class="av">唐</span><span class="nick">糖霜小饼</span><span class="tm">11-27</span></div><p>肤质档案坚持十一个月不容易，但画面构图有点单一，希望以后换换机位。</p><span class="ref">→ 肤质档案 11 月</span></div>
+        <div class="cmt"><div class="who"><span class="av">郑</span><span class="nick">郑在打灯</span><span class="tm">11-26</span></div><p>柔光箱尺寸对肤质的影响能不能单独做一期？现在这期只对比了硬柔，没细说尺寸。</p><span class="ref">→ 打光测试</span></div>
+        <div class="cmt"><div class="who"><span class="av">许</span><span class="nick">许多纹理</span><span class="tm">11-26</span></div><p>素颜镜头下的分寸感这期对谈质量很高，聊到了「真实」和「好看」不该是对立的。</p><span class="ref">→ 创作者对谈</span></div>
+        <div class="cmt"><div class="who"><span class="av">吴</span><span class="nick">吴限接近</span><span class="tm">11-25</span></div><p>90mm 和 100mm 的最近对焦距离实测很有用，正好在纠结买哪个。</p><span class="ref">→ 器材评测</span></div>
+        <div class="cmt"><div class="who"><span class="av">冯</span><span class="nick">冯虚御风</span><span class="tm">11-25</span></div><p>片子本身不错，但页面上有些条目简介写得太长，扫一眼看不完。建议压短点。</p><span class="ref">→ 综合反馈</span></div>
+        <div class="cmt"><div class="who"><span class="av">韩</span><span class="nick">韩式冷白皮</span><span class="tm">11-24</span></div><p>白平衡那节看完才知道之前自己的片子偏蓝，脸颊灰得像失血，回去重调了。</p><span class="ref">→ 深度解析</span></div>
+        <div class="cmt"><div class="who"><span class="av">曹</span><span class="nick">曹木木</span><span class="tm">11-24</span></div><p>想知道素颜特写和微距肤质到底怎么分工，看完问答明白了，一个看整体一个看局部。</p><span class="ref">→ 常见问答</span></div>
+        <div class="cmt"><div class="who"><span class="av">邓</span><span class="nick">邓灯灯</span><span class="tm">11-23</span></div><p>光影榜投票我投了窗光那期，虽然信息量小，但那种自然过渡真的很难拍。</p><span class="ref">→ 11 月光影榜</span></div>
+        <div class="cmt"><div class="who"><span class="av">蒋</span><span class="nick">蒋个故事</span><span class="tm">11-23</span></div><p>工程文件开放下载这点很加分，比只讲理论的教程有用得多。</p><span class="ref">→ 调色教程</span></div>
+        <div class="cmt"><div class="who"><span class="av">沈</span><span class="nick">沈默的镜头</span><span class="tm">11-22</span></div><p>顶光那组我看得有点晕，阴影太重了，可能不适合我这种想看质感的。</p><span class="ref">→ 光位对比</span></div>
+        <div class="cmt"><div class="who"><span class="av">彭</span><span class="nick">彭湃一点</span><span class="tm">11-22</span></div><p>侧 30 度那组是全场最佳，毛孔和血色都拍出来了，参数表也标得清楚。</p><span class="ref">→ 素颜打光实验室 06</span></div>
+        <div class="cmt"><div class="who"><span class="av">杨</span><span class="nick">杨桃切片</span><span class="tm">11-21</span></div><p>希望以后能加一期不同肤质在同光源下的横向对比，现在大多是同一个人。</p><span class="ref">→ 建议</span></div>
+        <div class="cmt"><div class="who"><span class="av">范</span><span class="nick">范特西的灯</span><span class="tm">11-21</span></div><p>新入驻那位主攻皮下血色还原的，看了两条，白平衡确实稳。</p><span class="ref">→ @像素皮相</span></div>
+      </div>
+    </section>
+
+    <!-- 9. 相关资讯 -->
+    <section class="section" id="news" aria-labelledby="h-news">
+      <div class="sec-head">
+        <h2 id="h-news"><span class="num">09</span>相关资讯</h2>
+        <span class="sub">近期具体动态</span>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-deng06/600/400" width="600" height="400" loading="lazy" alt="素颜打光实验室第六期上线的封面图">
+          <div>
+            <div class="nd">2026-11-29</div>
+            <h4>素颜打光实验室 06 上线，新增侧打对照组</h4>
+            <p>本期补入环形灯侧 45 度机位，与前五期的正打数据形成连续对比。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-weiju/600/400" width="600" height="400" loading="lazy" alt="微距镜头选购指南配图">
+          <div>
+            <div class="nd">2026-11-28</div>
+            <h4>微距镜头怎么选：90mm 与 100mm 对焦距离实测</h4>
+            <p>两条镜头的最近对焦距离差约 2cm，直接影响能否贴到鼻翼拍摄。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-huaji/600/400" width="600" height="400" loading="lazy" alt="换季肤质变化记录配图">
+          <div>
+            <div class="nd">2026-11-27</div>
+            <h4>换季记录：两颊泛红边界在十一月的变化</h4>
+            <p>肤质档案连续十个月的数据显示，泛红区域边界在换季期扩大约一成。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-tiaose/600/400" width="600" height="400" loading="lazy" alt="调色工程文件开放下载配图">
+          <div>
+            <div class="nd">2026-11-26</div>
+            <h4>调色工程文件开放下载，含肤色线参考层</h4>
+            <p>需登录后获取，文件内含示波器参考图层与三段原始素材。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-bangdan/600/400" width="600" height="400" loading="lazy" alt="11月光影榜投票页面配图">
+          <div>
+            <div class="nd">2026-11-25</div>
+            <h4>11 月光影榜投票开启，十部短片入围</h4>
+            <p>投票截至 12 月 2 日，入围作品以打光测试与微距肤质两类为主。</p>
+          </div>
+        </article>
+        <article class="news">
+          <img src="https://picsum.photos/seed/zixun-ruanzhuang/600/400" width="600" height="400" loading="lazy" alt="新创作者入驻配图">
+          <div>
+            <div class="nd">2026-11-26</div>
+            <h4>新创作者 @像素皮相 入驻，主攻皮下血色还原</h4>
+            <p>首两条短片均附白平衡校准过程，可作为肤色还原的参考范例。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10. 相关推荐 -->
+    <section class="section" id="relate" aria-labelledby="h-relate">
+      <div class="sec-head">
+        <h2 id="h-relate"><span class="num">10</span>延伸方向</h2>
+        <span class="sub">7 个具体入口</span>
+      </div>
+      <p class="sec-desc">如果你已经看完主推条目，这些是同一方向下更细的分支。</p>
+      <div class="tagindex">
+        <a href="#featured">皮下血色还原</a>
+        <a href="#deep">肤色线校准</a>
+        <a href="#featured">下颌线纹理记录</a>
+        <a href="#guide">固定机位长期拍摄</a>
+        <a href="#cats">反光板补光</a>
+        <a href="#deep">降饱和与细节保留</a>
+        <a href="#news">微距镜头对焦距离</a>
+      </div>
+    </section>
+
+    <!-- 11. 榜单 -->
+    <section class="section" id="rank" aria-labelledby="h-rank">
+      <div class="sec-head">
+        <h2 id="h-rank"><span class="num">11</span>11 月光影榜</h2>
+        <span class="sub">按综合评分排序</span>
+      </div>
+      <ul class="rank">
+        <li><span class="rk">1</span><span class="rn">素颜打光实验室 06：环形灯下的鼻梁高光</span><span class="rk-t">打光测试</span><span class="rv">9.4</span></li>
+        <li><span class="rk">2</span><span class="rn">北窗光一小时：同一张脸的肤质变化记录</span><span class="rk-t">自然光</span><span class="rv">9.3</span></li>
+        <li><span class="rk">3</span><span class="rn">鼻翼毛孔对照：三种清洁状态</span><span class="rk-t">微距肤质</span><span class="rv">9.1</span></li>
+        <li><span class="rk">4</span><span class="rn">肤质档案 11 月：换季后两颊的变化</span><span class="rk-t">肤质档案</span><span class="rv">9.0</span></li>
+        <li><span class="rk">5</span><span class="rn">硬光 vs 柔光：脸颊质感差在哪</span><span class="rk-t">光源对比</span><span class="rv">8.9</span></li>
+        <li><span class="rk">6</span><span class="rn">调色时怎么留住皮肤细节而不显脏</span><span class="rk-t">后期质感</span><span class="rv">8.7</span></li>
+        <li><span class="rk">7</span><span class="rn">侧 45 度单灯：颧骨高光的过渡</span><span class="rk-t">打光测试</span><span class="rv">8.6</span></li>
+        <li><span class="rk">8</span><span class="rn">出汗后皮肤反光的十分钟记录</span><span class="rk-t">微距肤质</span><span class="rv">8.4</span></li>
+        <li><span class="rk">9</span><span class="rn">白平衡偏蓝对肤色的具体影响</span><span class="rk-t">后期质感</span><span class="rv">8.2</span></li>
+        <li><span class="rk">10</span><span class="rn">反光板补光与自然光的衔接</span><span class="rk-t">器材评测</span><span class="rv">8.0</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="side-right">
+    <div class="r-card">
+      <div class="r-title">本周热看</div>
+      <ul class="hot-list">
+        <li><a class="hl-t" href="#featured">素颜打光实验室 06</a><div class="hl-m"><em>★ 9.4</em><span>1.2 万次</span></div></li>
+        <li><a class="hl-t" href="#featured">北窗光一小时</a><div class="hl-m"><em>★ 9.3</em><span>9,860 次</span></div></li>
+        <li><a class="hl-t" href="#featured">鼻翼毛孔对照</a><div class="hl-m"><em>★ 9.1</em><span>8,420 次</span></div></li>
+        <li><a class="hl-t" href="#deep">硬光 vs 柔光对比</a><div class="hl-m"><em>★ 8.9</em><span>7,310 次</span></div></li>
+        <li><a class="hl-t" href="#featured">肤质档案 11 月</a><div class="hl-m"><em>★ 9.0</em><span>6,940 次</span></div></li>
+      </ul>
+    </div>
+    <div class="r-card">
+      <div class="r-title">更新流</div>
+      <ul class="up-list">
+        <li><span class="u-t">09:20</span><span>打光实验室 06 正片</span></li>
+        <li><span class="u-t">21:05</span><span>微距镜头直播预告</span></li>
+        <li><span class="u-t">14:40</span><span>窗光延时补更</span></li>
+        <li><span class="u-t">18:12</span><span>肤质档案 11 月号</span></li>
+        <li><span class="u-t">10:30</span><span>硬柔对比修订第 3 版</span></li>
+        <li><span class="u-t">16:50</span><span>@像素皮相 入驻</span></li>
+      </ul>
+      <div class="r-tip">浅色标注条目为本周新增或修订，点击频道可查看完整列表。</div>
+    </div>
+    <div class="r-card">
+      <div class="r-title">常用入口</div>
+      <ul class="chan-list">
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#guide">观看路径</a></li>
+        <li><a href="#rank">月光影榜</a></li>
+        <li><a href="#news">相关资讯</a></li>
+      </ul>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="#top" aria-label="返回顶部">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="17" fill="none" stroke="#a882ff" stroke-width="1.6" opacity=".6"/>
+            <path d="M20 7c6 4 6 22 0 26-6-4-6-22 0-26z" fill="none" stroke="#e8a0c8" stroke-width="1.4"/>
+            <circle cx="20" cy="20" r="4.2" fill="#e8a0c8"/>
+          </svg>
+          <span class="logo-txt">美女<em>胱</em>得只剩皮肤</span>
+        </a>
+        <p>专注肤质特写与光影测试的影像频道。只谈皮肤本身在镜头下的呈现，收录素颜短片、微距记录、打光对照与后期拆解。</p>
+      </div>
+      <div class="foot-col">
+        <h5>内容频道</h5>
+        <a href="#featured">质感短片</a>
+        <a href="#cats">分类入口</a>
+        <a href="#rank">光影榜单</a>
+        <a href="#feed">更新动态</a>
+      </div>
+      <div class="foot-col">
+        <h5>观看参考</h5>
+        <a href="#guide">观看路径</a>
+        <a href="#deep">深度解析</a>
+        <a href="#faq">常见问答</a>
+        <a href="#relate">延伸方向</a>
+      </div>
+      <div class="foot-col">
+        <h5>社区</h5>
+        <a href="#comments">观众评论</a>
+        <a href="#news">相关资讯</a>
+        <a href="#overview">领域概览</a>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <div class="fb-l">页面所示评分、热度、时长与更新时间为频道示例数据，用于呈现内容组织方式；短片与创作者名称均为示例条目。本频道不提供下载服务，工程文件获取需登录后按条目说明操作。</div>
+      <div class="fb-r">© 2026 美女胱得只剩皮肤 · 影像频道</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  /* 移动端菜单 */
+  var btn = document.getElementById('menuBtn');
+  var nav = document.getElementById('headNav');
+  if(btn && nav){
+    btn.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '✕' : '☰';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        btn.textContent = '☰';
+      }
+    });
+  }
+
+  /* 本地搜索：查找页面可见条目文字 */
+  var input = document.getElementById('siteSearch');
+  var fb = document.getElementById('searchFb');
+  var main = document.querySelector('.main-col');
+
+  function collectItems(){
+    if(!main) return [];
+    var nodes = main.querySelectorAll('h3, .feed .tt, .cat b, .rank .rn, .tagindex a, .news h4, .faq summary');
+    var arr = [];
+    nodes.forEach(function(n){
+      var t = (n.textContent || '').trim();
+      if(t) arr.push({text:t, el:n});
+    });
+    return arr;
+  }
+  var items = collectItems();
+
+  function clearHi(){
+    items.forEach(function(it){
+      it.el.style.outline = '';
+      it.el.style.outlineOffset = '';
+    });
+  }
+
+  function runSearch(q){
+    if(!fb) return;
+    clearHi();
+    q = (q || '').trim();
+    if(!q){
+      fb.classList.remove('show');
+      fb.textContent = '';
+      return;
+    }
+    var hits = items.filter(function(it){ return it.text.indexOf(q) !== -1; });
+    fb.classList.add('show');
+    if(!hits.length){
+      fb.textContent = '未找到「' + q + '」相关内容，试试「微距」「打光」「调色」等词。';
+      return;
+    }
+    fb.textContent = '找到 ' + hits.length + ' 条相关：「' + hits[0].text.slice(0, 18) + '」等，点击可跳转。';
+    hits.slice(0, 6).forEach(function(it){
+      it.el.style.outline = '1.5px solid #7fe0d0';
+      it.el.style.outlineOffset = '3px';
+    });
+    fb.onclick = function(){
+      hits[0].el.scrollIntoView({behavior:'smooth', block:'center'});
+      fb.classList.remove('show');
+    };
+  }
+
+  if(input){
+    var timer = null;
+    input.addEventListener('input', function(){
+      clearTimeout(timer);
+      var v = input.value;
+      timer = setTimeout(function(){ runSearch(v); }, 180);
+    });
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ input.value=''; runSearch(''); input.blur(); }
+    });
+    document.addEventListener('click', function(e){
+      if(fb && !fb.contains(e.target) && e.target !== input){
+        fb.classList.remove('show');
+      }
+    });
+  }
+
+  /* 频道高亮 */
+  var chanLinks = document.querySelectorAll('.chan-list a[href^="#"]');
+  chanLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      chanLinks.forEach(function(b){ b.classList.remove('act'); });
+      a.classList.add('act');
+    });
+  });
+})();
+</script>
+</body>
+              </html>
